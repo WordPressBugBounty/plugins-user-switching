@@ -10,14 +10,14 @@
  *
  * Plugin Name:       User Switching
  * Description:       Instant switching between user accounts in WordPress and WooCommerce.
- * Version:           1.12.3
+ * Version:           1.13.0
  * Plugin URI:        https://wordpress.org/plugins/user-switching/
  * Author:            John Blackbourn
  * Author URI:        https://johnblackbourn.com
  * Text Domain:       user-switching
  * Domain Path:       /languages/
  * Network:           true
- * Requires at least: 6.3
+ * Requires at least: 6.4
  * Requires PHP:      7.4
  * License URI:       https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  *
@@ -36,7 +36,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'USER_SWITCHING_VERSION', '1.12.3' );
+define( 'USER_SWITCHING_VERSION', '1.13.0' );
 
 /**
  * Main singleton class for the User Switching plugin.
@@ -758,7 +758,7 @@ final class user_switching {
 		);
 
 		// Move the switch back link so it's within the wp_die message container.
-		function_exists( 'wp_print_inline_script_tag' ) && wp_print_inline_script_tag(
+		wp_print_inline_script_tag(
 			<<<'JS'
 			document.addEventListener( 'DOMContentLoaded', function() {
 				document.querySelector( '.wp-die-message' ).appendChild(

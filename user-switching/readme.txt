@@ -1,7 +1,7 @@
 # User Switching
 
-Stable tag: 1.12.3
-Tested up to: 7.1
+Stable tag: 1.13.0
+Tested up to: 7.2
 License: GPL v2 or later
 Tags: users, user switching, fast user switching, multisite, woocommerce
 Contributors: johnbillion
@@ -357,12 +357,17 @@ Do not report security issues on the WordPress.org support forums or via email. 
 [I am accepting sponsorships via the GitHub Sponsors program](https://github.com/sponsors/johnbillion) and any support you can give will help me maintain this plugin and keep it free for everyone.
 ## Changelog ##
 
+### 1.13.0 (8 December 2026) ###
+
+* Confirms support for WordPress 7.2
+* Bumps the minimum supported version of WordPress to 6.4
+
+
 ### 1.12.3 (28 November 2026) ###
 
 * Prevented users who are not Super Admins from switching to a Super Admin on Multisite when they've been granted the `switch_users` capability
 * The originating user's session is now destroyed when a switched user logs out
 * Switch-back cookies are now browser session cookies when Remember Me was not checked
-* The switch back URL is no longer repeated inside the inline JavaScript on the login screen
 * Uses the new people icon from the WordPress 7.2 icon library, with a Dashicons fallback
 
 
@@ -408,10 +413,6 @@ Do not report security issues on the WordPress.org support forums or via email. 
 
 * Confirms support for WordPress 6.8
 * Minor code quality improvements
-
-### 1.9.1 (5 December 2024) ###
-
-* Fixes the `wp_login` and `wp_logout` parameter usage which could cause a fatal error when passed an unexpected value.
 
 ### Earlier versions ###
 
